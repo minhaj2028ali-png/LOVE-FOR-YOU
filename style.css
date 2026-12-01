@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: sans-serif;
+  color: #702044;
+  background: linear-gradient(135deg,#ffe0ec,#ffb6d0,#ffcce0);
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 520px;
+  margin: 35px auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.rose {
+  font-size: 75px;
+  animation: heartbeat 2s infinite;
+}
+
+.small {
+  letter-spacing: 3px;
+  font-size: 11px;
+  margin: 15px 0;
+  color: #a13b69;
+}
+
+h1 {
+  font-size: 38px;
+  color: #e52e79;
+  text-shadow: 0 3px 12px #ffffff;
+}
+
+h2 {
+  margin: 20px 0;
+  font-size: 21px;
+}
+
+.card {
+  background: rgba(255,255,255,.75);
+  padding: 22px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #d95b8b33;
+  margin: 25px 0;
+}
+
+.card p {
+  margin: 17px 0;
+  line-height: 1.7;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 15px 27px;
+  color: white;
+  font-size: 16px;
+  background: linear-gradient(90deg,#ff4d91,#d92775);
+  box-shadow: 0 5px 15px #d9277555;
+  cursor: pointer;
+}
+
+#message {
+  margin: 20px;
+  font-size: 19px;
+  font-weight: bold;
+  line-height: 1.8;
+}
+
+.photo-section {
+  background: #ffffffa8;
+  padding: 22px;
+  border-radius: 25px;
+  margin-top: 30px;
+}
+
+.photo-section p {
+  margin: 15px 0;
+}
+
+#preview img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 8px;
+}
+
+footer {
+  padding: 30px 0;
+  color: #a13b69;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 7s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.15); }
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
